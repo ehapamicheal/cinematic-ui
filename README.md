@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🎬 Cinematic UI 
 
-## Getting Started
+This is an **immersive cinematic UI** project built entirely with **Next.js**, **Tailwind CSS**, **React Icons**, and **Framer Motion**.
+It’s designed to feel like a **movie intro** — blending **motion, depth, and emotion** through seamless transitions and parallax effects.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🧠 Project Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project showcases:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+* A **custom splash screen** with progress animation
+* A **Hero scene** featuring parallax depth and looping video background
+* A **Scene 2** continuation with cinematic transitions
+* Smooth navigation between scenes using simple React state
+* Clean, responsive layout styled with Tailwind CSS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 💡 Features
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+✅ Seamless splash screen loading animation
+✅ Cinematic Hero scene with depth and motion
+✅ Parallax background effects

@@ -1,26 +1,40 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /*=============== COLORS ===============*/
+ --color-text-color: #333333;
+
+  /* ============= MEDIA BREAK POINTS ============== */
+  --breakpoint-xxs: 320px;
+  --breakpoint-xs: 375px;
+  --breakpoint-ms: 425px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 900px;
+  --breakpoint-xl: 1024px;
+
+
+
+
+  /*=========== FONTS ================*/
+  --font-cinzel: "Cinzel", serif;
+  --font-inter: "Inter", sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  height: 100%;
 }
+
+
+@layer base {
+  .font-cinzel {
+    font-family: var(--font-cinzel);
+  }
+
+  .font-inter {
+    font-family: var(--font-inter);
+  }
+}
+
